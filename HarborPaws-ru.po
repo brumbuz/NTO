@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "ST_EN,SkipSaveName"
+msgid "Skip"
+msgstr "Пропустить"
+
+msgctxt "ST_EN,Yes"
+msgid "Yes"
+msgstr "Да"
+
+msgctxt "ST_EN,No"
+msgid "No"
+msgstr "Нет"
+
+msgctxt "ST_EN,ConfirmTutorialExit"
+msgid "Leaving for the main menu will reset your tutorial progress. Leave now?"
+msgstr "При выходе в главное меню текущий прогресс обучения сбросится. Выйти?"
